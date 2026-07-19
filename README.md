@@ -15,7 +15,8 @@
   <a href="docs/游戏机制.md">⚙️ 游戏机制</a> •
   <a href="docs/技术架构.md">🏗️ 技术架构</a> •
   <a href="docs/部署指南.md">🚀 部署指南</a> •
-  <a href="DEPLOY.md">📦 Cloudflare部署</a>
+  <a href="DEPLOY.md">📦 Cloudflare部署</a> •
+  <a href="docs/差距分析.md">📊 差距分析</a>
 </p>
 
 ---
@@ -148,6 +149,7 @@ chore: 构建/工具链更新
 | [技术架构](docs/技术架构.md) | 架构设计、核心模块、性能优化 |
 | [部署指南](docs/部署指南.md) | Cloudflare部署、监控、安全 |
 | [Cloudflare部署](DEPLOY.md) | 详细Cloudflare Pages部署步骤 |
+| [差距分析](docs/差距分析.md) | 当前实现与完整需求对比 |
 
 ---
 
