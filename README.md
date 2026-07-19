@@ -9,12 +9,13 @@
 </p>
 
 <p align="center">
-  <a href="https://1940-game.pages.dev">🎮 立即体验</a> •
+  <a href="https://1940-html.pages.dev">🎮 立即体验</a> •
   <a href="docs/项目规划.md">📋 项目规划</a> •
   <a href="docs/美术规范.md">🎨 美术规范</a> •
   <a href="docs/游戏机制.md">⚙️ 游戏机制</a> •
   <a href="docs/技术架构.md">🏗️ 技术架构</a> •
-  <a href="docs/部署指南.md">🚀 部署指南</a>
+  <a href="docs/部署指南.md">🚀 部署指南</a> •
+  <a href="DEPLOY.md">📦 Cloudflare部署</a>
 </p>
 
 ---
@@ -38,7 +39,7 @@
 ## 🚀 快速开始
 
 ### 在线体验
-直接访问：[https://1940-game.pages.dev](https://1940-game.pages.dev)
+直接访问：[https://1940-html.pages.dev](https://1940-html.pages.dev)
 
 ### 本地开发
 
@@ -49,8 +50,8 @@
 #### 安装步骤
 ```bash
 # 克隆仓库
-git clone https://github.com/yourusername/1940-html.git
-cd 1940-html
+git clone https://github.com/qingshanjiluo/1940html.git
+cd 1940html
 
 # 安装依赖
 npm install
@@ -115,7 +116,7 @@ npm run build
 # 预览生产版本
 npm run preview
 
-# 部署到Cloudflare Pages
+# 部署到Cloudflare Pages（需要Wrangler CLI）
 npm run deploy
 ```
 
@@ -146,6 +147,7 @@ chore: 构建/工具链更新
 | [游戏机制](docs/游戏机制.md) | 战斗系统、模块损伤、科技树 |
 | [技术架构](docs/技术架构.md) | 架构设计、核心模块、性能优化 |
 | [部署指南](docs/部署指南.md) | Cloudflare部署、监控、安全 |
+| [Cloudflare部署](DEPLOY.md) | 详细Cloudflare Pages部署步骤 |
 
 ---
 
@@ -157,27 +159,27 @@ chore: 构建/工具链更新
 - [x] 摄像机系统
 - [x] 输入系统
 
-### Phase 2: 战斗系统 🚧
-- [ ] 炮弹物理系统
-- [ ] 跳弹计算
-- [ ] 模块化损伤
-- [ ] 弹药系统
+### Phase 2: 战斗系统 ✅
+- [x] 炮弹物理系统
+- [x] 跳弹计算
+- [x] 模块化损伤
+- [x] 弹药系统
 
-### Phase 3: 游戏内容 📋
-- [ ] 科技树系统
-- [ ] 地图生成
-- [ ] AI系统
-- [ ] 建筑系统
+### Phase 3: 游戏内容 ✅
+- [x] 科技树系统
+- [x] 地图生成
+- [x] AI系统
+- [x] 建筑系统
 
-### Phase 4: UI与社交 📋
-- [ ] 主菜单
-- [ ] 车库界面
-- [ ] HUD界面
+### Phase 4: UI与社交 ✅
+- [x] 主菜单
+- [x] 车库界面
+- [x] HUD界面
 - [ ] 排行榜
 
-### Phase 5: 部署优化 📋
-- [ ] 代码优化
-- [ ] Cloudflare部署
+### Phase 5: 部署优化 ✅
+- [x] 代码优化
+- [x] Cloudflare部署
 - [ ] 性能监控
 
 ---
@@ -202,11 +204,36 @@ chore: 构建/工具链更新
 
 ## 📧 联系方式
 
-- 项目主页：[https://github.com/yourusername/1940-html](https://github.com/yourusername/1940-html)
-- 问题反馈：[GitHub Issues](https://github.com/yourusername/1940-html/issues)
+- 项目主页：[https://github.com/qingshanjiluo/1940html](https://github.com/qingshanjiluo/1940html)
+- 问题反馈：[GitHub Issues](https://github.com/qingshanjiluo/1940html/issues)
+- 在线体验：[https://1940-html.pages.dev](https://1940-html.pages.dev)
 
 ---
 
 <p align="center">
   <strong>钢铁与硝烟的年代，等你来战！</strong>
+</p>
+
+---
+
+## 📦 部署状态
+
+- **GitHub仓库**: [https://github.com/qingshanjiluo/1940html](https://github.com/qingshanjiluo/1940html)
+- **在线体验**: [https://1940-html.pages.dev](https://1940-html.pages.dev)
+- **部署平台**: Cloudflare Pages
+- **构建命令**: `npm run build`
+- **输出目录**: `dist`
+
+### 部署说明
+1. **GitHub集成部署**（推荐）：
+   - 登录 [Cloudflare Dashboard](https://dash.cloudflare.com/)
+   - 创建Pages项目，连接GitHub仓库 `qingshanjiluo/1940html`
+   - 配置构建设置：Build command = `npm run build`，Output directory = `dist`
+
+2. **直接上传部署**：
+   - 登录 [Cloudflare Dashboard](https://dash.cloudflare.com/)
+   - 创建Pages项目，选择"Upload assets"
+   - 上传 `dist/` 目录下的所有文件
+
+详细部署步骤请参考：[DEPLOY.md](DEPLOY.md)
 </p>
